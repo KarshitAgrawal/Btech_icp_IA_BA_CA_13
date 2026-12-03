@@ -1,0 +1,44 @@
+{
+  "name": "keepsake-occasion-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "seed": "node server/seed.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "dev": "npm run build && npm start",
+    "test": "node --test tests/*.test.js",
+    "lint": "eslint server shared scripts",
+    "format:check": "prettier --check client server shared"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-devanagari": "^5.2.0",
+    "bcryptjs": "^3.0.2",
+    "canvas-confetti": "^1.9.3",
+    "cloudinary": "^2.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "framer-motion": "^12.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "lenis": "^1.2.0",
+    "mongoose": "^8.12.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.20.0",
+    "prettier": "^3.5.0",
+    "vite": "^6.2.0"
+  }
+}
